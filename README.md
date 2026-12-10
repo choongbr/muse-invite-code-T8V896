@@ -24,3 +24,4 @@ As of 10 Dec 2026: 10 redeemed, 20 spots left out of 30.
 - Can I use more than one code? No, one code per account.
 
 Disclosure: T8V896 is my Muse invite code. If you redeem it, we both get 1 billion Muse tokens.
+Direct invite link: https://muse.ai/invite/T8V896
