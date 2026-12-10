@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://choongbr.github.io/muse-invite-code-T8V896/sitemap.xml
