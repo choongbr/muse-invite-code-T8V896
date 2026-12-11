@@ -3,6 +3,9 @@
 ## Muse invite code
 T8V896
 
+Live community app: https://muse-invite-codes-7y1.pages.dev
+Submit your own Muse invite code there, or copy T8V896.
+
 ## What is Muse?
 Muse is Meta's personal AI agent. It does work for you, not just answers questions.
 
