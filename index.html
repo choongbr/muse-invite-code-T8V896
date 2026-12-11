@@ -74,7 +74,6 @@
     <p><strong>20 of 30 left</strong> <span class="muted" data-i18n="left">· 10 redeemed · 20 vagas restantes de 30 · 10 resgatados</span></p>
     <p class="muted" data-i18n="updated">Updated 10 Dec 2026. Atualizado em 10 dez 2026.</p>
   </section>
-
   <section>
     <h2 data-i18n="how">How to redeem / Como resgatar</h2>
     <ol>
@@ -164,10 +163,9 @@ function renderCodes(list) {
       <button class="btn ghost" type="button" onclick="copyCode('${c.code}', this)">Copy / Copiar</button>
     </div>`).join('');
 }
-
 async function loadCodes() {
   try {
-    const res = await fetch('/api/codes');
+    const res = await fetch('https://muse-invite-codes.brpiemonte.workers.dev/api/codes');
     if (!res.ok) throw new Error('API unavailable');
     const data = await res.json();
     renderCodes(data.codes || []);
@@ -187,7 +185,7 @@ document.getElementById('submit-form').addEventListener('submit', async (e) => {
   if (!/^[A-Z0-9]{6}$/.test(code)) { status.textContent = lang === 'pt' ? 'Código inválido: use 6 letras ou números.' : 'Invalid code: use 6 letters or numbers.'; return; }
   const payload = { code, nickname, uses_left };
   try {
-    const res = await fetch('/api/codes', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+    const res = await fetch('https://muse-invite-codes.brpiemonte.workers.dev/api/codes', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
     if (!res.ok) throw new Error(await res.text());
     status.textContent = lang === 'pt' ? 'Código publicado!' : 'Code published!';
   } catch {
