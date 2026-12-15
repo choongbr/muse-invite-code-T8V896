@@ -18,7 +18,7 @@ Muse is Meta's personal AI agent. It does work for you, not just answers questio
 When a new user joins Muse and redeems T8V896 within 48 hours, both the new user and the inviter get 1 billion Muse tokens. One code per account, ever. After 48 hours the redeem option disappears. Codes are free, never pay anyone for one.
 
 ## Is T8V896 still working?
-As of 10 Dec 2026: 10 redeemed, 20 spots left out of 30.
+As of 15 Dec 2026: 10 redeemed, 20 spots left out of 30.
 
 ## FAQ
 - Is the Muse invite code free? Yes, codes are free.
