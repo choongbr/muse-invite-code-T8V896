@@ -1,6 +1,6 @@
 # How to get more Muse invite redemptions: the tutorial
 
-This is what I did to get 10 redemptions of my Muse invite code T8V896, with 20 spots left out of 30.
+This is what I did to get 13 redemptions of my Muse invite code T8V896, with 17 spots left out of 30.
 
 ## Step 1: Get your code
 In Muse, open your Invite screen and copy your 6-character code. Check how many uses are left. One code per new account, redeem within 48 hours of joining.
@@ -24,4 +24,4 @@ Do not post the same code 10 times in a row on Reddit or in a community that ban
 Code: T8V896
 Join: https://muse.ai/join
 Direct link: https://muse.ai/invite/T8V896
-Status on 10 Dec 2026: 10 redeemed, 20 left.
+Status on 26 Dec 2026: 13 redeemed, 17 left.
